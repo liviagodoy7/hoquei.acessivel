@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Conheça o Hóquei sobre a Grama no Brasil: história, atletas, competições e como praticar"
+    />
+    <title>Hóquei sobre a Grama no Brasil | História e Desenvolvimento</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header role="banner">
+      <div class="container-cabecalho">
+        <div class="logo-titulo">
+          <h1 id="titulo-site">Hóquei sobre a Grama no Brasil</h1>
+          <p class="subtitulo">Conheça o esporte e sua trajetória no país</p>
+        </div>
+        <nav aria-label="Menu principal">
+          <button
+            class="botao-menu"
+            aria-expanded="false"
+            aria-controls="menu-principal"
+          >
+            <span class="linha-menu"></span> <span class="linha-menu"></span>
+            <span class="linha-menu"></span>
+            <span class="texto-oculto">Menu</span>
+          </button>
+          <ul id="menu-principal">
+            <li><a href="#origens">Origens</a></li>
+            <li><a href="#selecao">Seleção Brasileira</a></li>
+            <li><a href="#atletas">Nossos Atletas</a></li>
+            <li><a href="#competicoes">Competições</a></li>
+            <li><a href="#praticar">Como Praticar</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="conteudo-principal" role="main">
+      <section id="hero" aria-labelledby="titulo-hero">
+        <div class="container-hero">
+          <div class="conteudo-hero">
+            <h2 id="titulo-hero">
+              Hóquei sobre a Grama: Velocidade, Estratégia e Paixão
+            </h2>
+            <p>
+              Um dos esportes mais antigos do mundo, combinando agilidade,
+              técnica e trabalho em equipe
+            </p>
+            <a href="#origens" class="botao-destaque">Conheça a História</a>
+          </div>
+          <div class="imagem-hero">
+            <div class="placeholder-hero" role="img">
+              <img src="hoquei.jpg" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="origens" aria-labelledby="titulo-origens">
+        <div class="container">
+          <h2 id="titulo-origens">
+            Origens e História do Hóquei sobre a Grama
+          </h2>
+          <div class="linha-tempo">
+            <div class="evento-tempo">
+              <div class="data-tempo"></div>
+              <div class="conteudo-tempo">
+                <h3>Século IV A.C. - Primeiros Registros</h3>
+                <p>
+                  Registros de jogos similares ao hóquei foram encontrados em
+                  civilizações antigas como Egito, Pérsia e Grécia. Na Pérsia,
+                  um jogo chamado "Chugan" era praticado a cavalo, enquanto na
+                  Grécia havia um jogo com bastão e bola.
+                </p>
+              </div>
+            </div>
+            <div class="evento-tempo">
+              <div class="data-tempo"></div>
+              <div class="conteudo-tempo">
+                <h3>Século XIX - Modernização na Inglaterra</h3>
+                <p>
+                  O hóquei moderno foi desenvolvido na Inglaterra durante o
+                  século XIX, com a formação do primeiro clube, o Blackheath
+                  Hockey Club, em 1861. As regras foram padronizadas em 1886 com
+                  a criação da Hockey Association.
+                </p>
+              </div>
+            </div>
+            <div class="evento-tempo">
+              <div class="data-tempo"></div>
+              <div class="conteudo-tempo">
+                <h3>1908 - Estreia Olímpica</h3>
+                <p>
+                  O hóquei sobre a grama fez sua primeira aparição nos Jogos
+                  Olímpicos de Londres em 1908. Desde então, tornou-se um
+                  esporte olímpico regular, com exceção dos Jogos de 1924 em
+                  Paris.
+                </p>
+              </div>
+            </div>
+            <div class="evento-tempo">
+              <div class="data-tempo"></div>
+              <div class="conteudo-tempo">
+                <h3>Década de 1950 -Chegada ao Brasil</h3>
+                <p>
+                  O hóquei sobre a grama chegou ao Brasil através de clubes
+                  tradicionais como o Flamengo e o São Paulo Athletic Club,
+                  inicialmente praticado por comunidades estrangeiras.
+                </p>
+              </div>
+            </div>
+            <div class="evento-tempo">
+              <div class="data-tempo"></div>
+              <div class="conteudo-tempo">
+                <h3>2001 - Criação da CBHG</h3>
+                <p>
+                  Fundada a Confederação Brasileira de Hóquei sobre a Grama e
+                  Indoor, marcando o início da organização formal do esporte no
+                  país e abrindo caminho para participações em competições
+                  internacionais.
+                </p>
+              </div>
+            </div>
+          </div>
+         
+        <div class="regras-container">
+            <h3>Regras Básicas do Hóquei</h3>
+  
+            <div class="abas-regras" role="tablist" aria-label="Categorias de Hóquei">
+              <button class="aba-regra ativa" role="tab" aria-selected="true" aria-controls="conteudo-hoquei5" id="aba-hoquei5">Hóquei 5</button>
+              <button class="aba-regra" role="tab" aria-selected="false" aria-controls="conteudo-indoor" id="aba-indoor">Indoor</button>
+              <button class="aba-regra" role="tab" aria-selected="false" aria-controls="conteudo-hoquei11" id="aba-hoquei11">Hóquei 11</button>
+            </div>
+  
+            <div id="conteudo-hoquei5" class="conteudo-aba ativo" role="tabpanel" aria-labelledby="aba-hoquei5">
+              <div class="cartoes-regras">
+                <div class="cartao-regra">
+                  <h4>Objetivo</h4>
+                  <p>Marcar gols em um campo reduzido, com equipes de 5 jogadores cada, priorizando agilidade e passes rápidos.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Duração</h4>
+                  <p>Partidas com 2 tempos de 10 minutos, ritmo intenso e substituições ilimitadas.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Campo</h4>
+                  <p>Campo sintético de 40x25 metros, com cercas laterais que mantêm a bola em jogo.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div id="conteudo-indoor" class="conteudo-aba" role="tabpanel" aria-labelledby="aba-indoor" hidden>
+              <div class="cartoes-regras">
+                <div class="cartao-regra">
+                  <h4>Objetivo</h4>
+                  <p>Versão adaptada para quadras, com 6 jogadores por equipe e ritmo técnico e rápido.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Regras Especiais</h4>
+                  <p>Proibido levantar a bola e o uso das bordas laterais para passes é permitido.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Duração</h4>
+                  <p>Dois tempos de 20 minutos com intervalo curto.</p>
+                </div>
+              </div>
+            </div>
+  
+            <div id="conteudo-hoquei11" class="conteudo-aba" role="tabpanel" aria-labelledby="aba-hoquei11" hidden>
+              <div class="cartoes-regras">
+                <div class="cartao-regra">
+                  <h4>Objetivo</h4>
+                  <p>Jogo tradicional com 11 jogadores em campo, buscando marcar gols em tempo regulamentar.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Duração</h4>
+                  <p>Partidas de 4 tempos de 15 minutos, com pausas e análise por vídeo em torneios oficiais.</p>
+                </div>
+                <div class="cartao-regra">
+                  <h4>Campo</h4>
+                  <p>Campo sintético de 91,4x55 metros, com metas e marcações oficiais da Federação Internacional.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      </section>
+      <section id="selecao" aria-labelledby="titulo-selecao">
+        <div class="container">
+          <h2 id="titulo-selecao">A Seleção Brasileira</h2>
+          <p class="introducao-secao">
+            A seleção brasileira de hóquei sobre a grama, conhecida como
+            "Seleção Canarinho", representa o Brasil em competições
+            internacionais. A equipe tem mostrado crescimento constante,
+            participando de torneios pan-americanos e buscando uma vaga em Jogos
+            Olímpicos.
+          </p>
+          <div class="container-estatisticas">
+            <div class="cartao-estatistica">
+              <div class="numero-estatistica">2007</div>
+              <div class="descricao-estatistica">Ano de fundação da CBHG</div>
+            </div>
+            <div class="cartao-estatistica">
+              <div class="numero-estatistica">5º</div>
+              <div class="descricao-estatistica">
+                Posição no Pan-Americano 2022
+              </div>
+            </div>
+            <div class="cartao-estatistica">
+              <div class="numero-estatistica">15+</div>
+              <div class="descricao-estatistica">Clubes filiados à CBHG</div>
+            </div>
+            <div class="cartao-estatistica">
+              <div class="numero-estatistica">2018</div>
+              <div class="descricao-estatistica">
+                Medalha de bronze nos Jogos Sul-Americanos
+              </div>
+            </div>
+          </div>
+          <div class="conquistas">
+            <h3>Principais Conquistas</h3>
+            <ul class="lista-conquistas">
+              <li>
+                Medalha de bronze nos Jogos Sul-Americanos de 2018 (masculino)
+              </li>
+              <li>5º lugar no Campeonato Pan-Americano de 2022</li>
+              <li>
+                Participação em múltiplas edições dos Jogos Pan-Americanos
+              </li>
+              <li>
+                Desenvolvimento de atletas em competições internacionais de base
+              </li>
+            </ul>
+          </div>
+          <button
+            id="botao-expansao"
+            aria-expanded="false"
+            aria-controls="conteudo-expansao"
+          >
+            <span class="texto-botao">Ver mais informações</span>
+            <span class="icone-expansao" aria-hidden="true"></span>
+          </button>
+          <div id="conteudo-expansao" hidden class="conteudo-expansivel">
+            <p>
+              A seleção brasileira masculina conquistou a medalha de bronze nos
+              Jogos Sul-Americanos de 2018, um marco importante para o
+              desenvolvimento do esporte no país.
+            </p>
+            <p>
+              Atualmente, a CBHG trabalha em projetos de base para identificar e
+              desenvolver novos talentos, com foco na expansão do esporte para
+              todas as regiões do Brasil. Um dos principais programas é o
+              "Hóquei na Escola", que visa introduzir a modalidade no currículo
+              de educação física.
+            </p>
+            <p>
+              A seleção feminina também tem mostrado evolução, com atletas
+              atuando em clubes internacionais e trazendo experiência valiosa
+              para o desenvolvimento do esporte no Brasil.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="atletas" aria-labelledby="titulo-atletas">
+        <div class="container">
+          <h2 id="titulo-atletas">Nossos Atletas</h2>
+          <p class="introducao-secao">
+            Conheça alguns dos principais atletas da seleção brasileira de
+            hóquei sobre a grama:
+          </p>
+          <div class="container-atletas">
+            <div class="cartao-atleta">
+              <div class="foto-atleta-container">
+                <div
+                  class="foto-atleta"
+                  role="img"
+                  
+                  aria-label="Victor Godoy - Atleta de hóquei sobre a grama"
+                ><img src="victor.png" alt=""></div>
+              </div>
+              <div class="info-atleta">
+                <h3 class="nome-atleta">Victor Godoy</h3>
+                <div class="clube-atleta">SESI-SP</div>
+                <div class="posicao-atleta">Meio-campo</div>
+                <div class="biografia-atleta">
+                  <p>
+                    Victor Godoy é um dos principais nomes do hóquei sobre a
+                    grama brasileiro. Representando o SESI-SP, ele se destaca
+                    por sua técnica apurada e visão de jogo.
+                  </p>
+                  <p>
+                    Com participação em diversas competições nacionais e
+                    internacionais, Victor é conhecido por sua liderança em
+                    campo e capacidade de decisão nos momentos importantes do
+                    jogo.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="cartao-atleta">
+              <div class="foto-atleta-container">
+                <div
+                  class="foto-atleta"
+                  role="img"
+                  aria-label="Lucas Paixão - Atleta de hóquei sobre a grama"
+                ><img src="lucas.png" alt=""></div>
+              </div>
+              <div class="info-atleta">
+                <h3 class="nome-atleta">Lucas Paixão</h3>
+                <div class="clube-atleta">Desterro</div>
+                <div class="posicao-atleta">Meio-campo</div>
+                <div class="biografia-atleta">
+                  <p>
+                    Lucas Paixão é um talentoso jogador que defende as cores do
+                    Desterro. Sua velocidade e habilidade com o taco o tornam um
+                    jogador fundamental no meio-campo.
+                  </p>
+                  <p>
+                    Com passagem pela seleção brasileira em diversas categorias,
+                    Lucas representa a nova geração do hóquei nacional,
+                    mostrando evolução constante e grande potencial.
+                  </p>
+                </div>
+              </div>
+            </div>
+            <div class="cartao-atleta">
+              <div class="foto-atleta-container">
+                <div
+                  class="foto-atleta"
+                  role="img"
+                  aria-label="Paloma Simon - Atleta de hóquei sobre a grama"
+                ><img src="Paloma.png" alt=""></div>
+              </div>
+              <div class="info-atleta">
+                <h3 class="nome-atleta">Paloma Simon</h3>
+                <div class="clube-atleta">Rio Hockey / Macau</div>
+                <div class="posicao-atleta">Atacante</div>
+                <div class="biografia-atleta">
+                  <p>
+                    Paloma Simon é uma das principais jogadoras do hóquei
+                    feminino brasileiro. Representando o Rio Hockey no Brasil e
+                    com experiência internacional em Macau, ela traz uma visão
+                    global do esporte.
+                  </p>
+                  <p>
+                    Sua técnica refinada e compreensão tática do jogo a tornam
+                    uma peça fundamental tanto para seu clube quanto para a
+                    seleção brasileira feminina.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="competicoes" aria-labelledby="titulo-competicoes">
+        <div class="container">
+          <h2 id="titulo-competicoes">Competições e Próximos Jogos</h2>
+          <p class="introducao-secao">
+            Confira as principais competições que a seleção brasileira
+            participará nos próximos meses:
+          </p>
+          <div
+            class="container-tabela"
+            role="region"
+            aria-labelledby="legenda-tabela-jogos"
+          >
+            <table
+              class="tabela-jogos"
+              aria-label="Próximos jogos da seleção brasileira"
+            >
+              <caption id="legenda-tabela-jogos">
+                Calendário de jogos da seleção brasileira de hóquei sobre a
+                grama
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Data</th>
+                  <th scope="col">Competição</th>
+                  <th scope="col">Adversário</th>
+                  <th scope="col">Local</th>
+                  <th scope="col">Horário (BRT)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>15/09/2024</td>
+                  <td>Campeonato Sul-Americano</td>
+                  <td>Argentina</td>
+                  <td>Santiago, Chile</td>
+                  <td>16:00</td>
+                </tr>
+                <tr>
+                  <td>22/09/2024</td>
+                  <td>Campeonato Sul-Americano</td>
+                  <td>Chile</td>
+                  <td>Santiago, Chile</td>
+                  <td>14:30</td>
+                </tr>
+                <tr>
+                  <td>05/10/2024</td>
+                  <td>Amistoso Internacional</td>
+                  <td>Uruguai</td>
+                  <td>Porto Alegre, Brasil</td>
+                  <td>15:00</td>
+                </tr>
+                <tr>
+                  <td>18/10/2024</td>
+                  <td>Taça das Américas</td>
+                  <td>Canadá</td>
+                  <td>Lima, Peru</td>
+                  <td>17:00</td>
+                </tr>
+                <tr>
+                  <td>25/10/2024</td>
+                  <td>Taça das Américas</td>
+                  <td>Estados Unidos</td>
+                  <td>Lima, Peru</td>
+                  <td>19:30</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="competicoes-destaque">
+            <h3>Principais Competições Internacionais</h3>
+            <div class="cartoes-competicoes">
+              <div class="cartao-competicao">
+                <h4>Jogos Olímpicos</h4>
+                <p>
+                  O torneio mais importante do hóquei sobre a grama, realizado a
+                  cada quatro anos.
+                </p>
+              </div>
+              <div class="cartao-competicao">
+                <h4>Campeonato Mundial</h4>
+                <p>
+                  Realizado a cada quatro anos, reúne as melhores seleções do
+                  mundo.
+                </p>
+              </div>
+              <div class="cartao-competicao">
+                <h4>Jogos Pan-Americanos</h4>
+                <p>
+                  Competição continental que oferece vagas para os Jogos
+                  Olímpicos.
+                </p>
+              </div>
+              <div class="cartao-competicao">
+                <h4>Liga Mundial</h4>
+                <p>
+                  Competição anual que classifica para o Campeonato Mundial.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="praticar" aria-labelledby="titulo-praticar">
+        <div class="container">
+          <h2 id="titulo-praticar">Como Praticar Hóquei sobre a Grama</h2>
+          <div class="passos-pratica">
+            <div class="passo">
+              <div class="numero-passo">1</div>
+              <div class="conteudo-passo">
+                <h3>Encontre um Clube</h3>
+                <p>
+                  Procure clubes filiados à CBHG em sua região. Muitos clubes
+                  oferecem aulas para iniciantes de todas as idades.
+                </p>
+              </div>
+            </div>
+            <div class="passo">
+              <div class="numero-passo">2</div>
+              <div class="conteudo-passo">
+                <h3>Equipamento Básico</h3>
+                <p>
+                  Para começar, você precisará de um taco de hóquei, uma bola
+                  específica, caneleiras e protetor bucal.
+                </p>
+              </div>
+            </div>
+            <div class="passo">
+              <div class="numero-passo">3</div>
+              <div class="conteudo-passo">
+                <h3>Aprenda os Fundamentos</h3>
+                <p>
+                  Domine as técnicas básicas como condução de bola, passes,
+                  recepção e finalização.
+                </p>
+              </div>
+            </div>
+            <div class="passo">
+              <div class="numero-passo">4</div>
+              <div class="conteudo-passo">
+                <h3>Participe de Treinos</h3>
+                <p>
+                  Junte-se a um grupo de treinamento regular para desenvolver
+                  suas habilidades e compreensão tática.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="locais-pratica">
+            <h3>Onde Praticar no Brasil</h3>
+            <ul class="lista-locais">
+              <li>
+                <strong>São Paulo:</strong> SESI-SP, São José Hóquei Clube,
+                Grêmio Interlagos, Macau e Mogi Hóquei
+              </li>
+              <li>
+                <strong>Rio de Janeiro:</strong> Rio Hockey, Germânia e Carioca
+              </li>
+              <li><strong>Santa Catarina:</strong> Desterro Hockey Clube e Floripa </li>
+              <li><strong>Minas Gerais:</strong>Farroupilha Hóquei</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="contato" aria-labelledby="titulo-contato">
+        <div class="container">
+          <h2 id="titulo-contato">Entre em Contato</h2>
+          <p class="introducao-secao">
+            Quer saber mais sobre hóquei sobre a grama no Brasil, apoiar a
+            seleção ou começar a praticar? Entre em contato conosco:
+          </p>
+          <div class="container-contato">
+            <form class="formulario-contato" id="formulario-contato">
+              <div class="grupo-formulario">
+                <label for="nome">Nome completo:</label>
+                <input
+                  type="text"
+                  id="nome"
+                  name="nome"
+                  required
+                  aria-required="true"
+                />
+              </div>
+              <div class="grupo-formulario">
+                <label for="email">E-mail:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  aria-required="true"
+                />
+              </div>
+              <div class="grupo-formulario">
+                <label for="assunto">Assunto:</label>
+                <select
+                  id="assunto"
+                  name="assunto"
+                  required
+                  aria-required="true"
+                >
+                  <option value="">Selecione um assunto</option>
+                  <option value="info">Informações sobre o esporte</option>
+                  <option value="apoio">Como apoiar a seleção</option>
+                  <option value="treino">Como começar a treinar</option>
+                  <option value="voluntario">Trabalho voluntário</option>
+                  <option value="parceria">Parcerias e patrocínios</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="grupo-formulario">
+                <label for="mensagem">Mensagem:</label>
+                <textarea
+                  id="mensagem"
+                  name="mensagem"
+                  rows="5"
+                  required
+                  aria-required="true"
+                ></textarea>
+              </div>
+              <button type="submit" class="botao-enviar">
+                Enviar Mensagem
+              </button>
+            </form>
+            <div class="informacoes-contato">
+              <h3>Outras formas de contato</h3>
+              <div class="item-contato">
+                <h4>Confederação Brasileira de Hóquei sobre a Grama</h4>
+                <p>
+                  Site:
+                  <a href="https://hoqueisobregrama.com.br/" target="_blank">cbhg.com.br</a>
+                </p>
+              </div>
+              <div class="item-contato">
+                <h4>Redes Sociais</h4>
+                <div class="redes-sociais">
+                  <a href="https://www.instagram.com/brasil_hoquei/" aria-label="Instagram do Hóquei Brasileiro"
+                    >Instagram</a
+                  >
+                  <a href="https://x.com/Brasil_Hoquei" aria-label="Twitter do Hóquei Brasileiro"
+                    >Twitter</a
+                  >
+                  <a href="https://www.youtube.com/@hoqueitv_oficial" aria-label="YouTube do Hóquei Brasileiro"
+                    >YouTube</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer role="contentinfo">
+      <div class="container-rodape">
+        <div class="conteudo-rodape">
+          <div class="info-rodape">
+            <p>
+              &copy; 2024 - Hóquei sobre a Grama no Brasil | Desenvolvido com
+              orgulho brasileiro
+            </p>
+            <p>
+              Confederação Brasileira de Hóquei sobre a Grama e Indoor (CBHG)
+            </p>
+          </div>
+          <div class="links-rodape">
+            <a href="#" aria-label="Política de privacidade"
+              >Política de Privacidade</a
+            >
+            <a href="#" aria-label="Termos de uso">Termos de Uso</a>
+            <a href="#" aria-label="Acessibilidade">Acessibilidade</a>
+            <a href="#" aria-label="Mapa do site">Mapa do Site</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <div class="controles-acessibilidade">
+      <button id="aumentar-fonte" aria-label="Aumentar tamanho da fonte">
+        A+
+      </button>
+      <button id="diminuir-fonte" aria-label="Diminuir tamanho da fonte">
+        A-
+      </button>
+      <button id="alto-contraste" aria-label="Ativar modo de alto contraste">
+        Alto Contraste
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
